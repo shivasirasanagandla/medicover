@@ -4,7 +4,19 @@ import consultingImage from "@/assets/consulting-work.jpg";
 
 const About = () => {
   return (
-    <section id="about" className="py-20 bg-secondary/30">
+    <section id="about" className="py-20 bg-secondary/30 medical-section-bg relative overflow-hidden">
+      {/* Floating medical icons */}
+      <div className="absolute top-20 right-10 opacity-10">
+        <div className="animate-float">
+          <Target className="h-16 w-16 text-medical-blue" />
+        </div>
+      </div>
+      <div className="absolute bottom-20 left-10 opacity-10">
+        <div className="animate-bounce-gentle">
+          <Eye className="h-12 w-12 text-medical-green" />
+        </div>
+      </div>
+      
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           
@@ -59,7 +71,7 @@ const About = () => {
           </div>
 
           {/* Image */}
-          <div className="animate-scale-in">
+          <div className="animate-gentle-appear">
             <div className="relative">
               <img 
                 src={consultingImage} 
@@ -68,7 +80,7 @@ const About = () => {
               />
               
               {/* Floating Stats Card */}
-              <Card className="absolute -bottom-6 -left-6 bg-white p-6 shadow-medical">
+              <Card className="absolute -bottom-6 -left-6 bg-white p-6 shadow-medical animate-counter-up">
                 <div className="flex items-center gap-4">
                   <div className="text-center">
                     <div className="text-3xl font-bold text-primary">25+</div>

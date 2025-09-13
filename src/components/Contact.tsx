@@ -6,7 +6,7 @@ import { MapPin, Phone, Mail, Globe, Send, Building2 } from "lucide-react";
 
 const Contact = () => {
   return (
-    <section id="contact" className="py-20 bg-background">
+    <section id="contact" className="py-20 bg-background medical-section-bg relative overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold mb-4">Let's Build the Future of Healthcare – Together</h2>
